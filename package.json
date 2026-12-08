@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "postinstall": "node scripts/setupAssets.mjs",
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/setupAssets.mjs && tsc -b && vite build",
     "lint": "oxlint",
     "benchmark": "node --experimental-strip-types scripts/runFieldBenchmark.ts",
     "preview": "vite preview"
