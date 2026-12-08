@@ -1,0 +1,425 @@
+{
+  "generatedAtIso": "2026-12-07T06:36:07.950Z",
+  "engineVersion": "1.0.0-phase4",
+  "counting": {
+    "targetRepsPerDiscipline": 100,
+    "overallInSpecTotalReps": 2100,
+    "overallInSpecErrorReps": 0,
+    "overallInSpecErrorPct": 0,
+    "meetsCommercialKpi": true,
+    "environments": [
+      {
+        "id": "tripod_frontal",
+        "nameKo": "표준 삼각대 정면 (0° · 일반 실내조명)",
+        "conditionSummary": "Yaw 0°, Pitch 0°, σ=0.002, 60fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "diagonal_15deg",
+        "nameKo": "권장 사선 거치 (15° 사선 · Rack 가림 최소화)",
+        "conditionSummary": "Yaw +15°, Pitch 0°, σ=0.0025, 60fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "body_type_short_limb",
+        "nameKo": "체형 편차 A (단신·짧은 팔 비율 -12%)",
+        "conditionSummary": "Limb ratio 0.88x, Yaw +10°, σ=0.002, 60fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "body_type_long_limb",
+        "nameKo": "체형 편차 B (장신·긴 팔 비율 +12%)",
+        "conditionSummary": "Limb ratio 1.12x, Yaw -10°, σ=0.002, 60fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "low_light_30fps",
+        "nameKo": "저조명 실내 웹캠 (30fps · 키포인트 떨림 σ=0.0055)",
+        "conditionSummary": "Yaw +10°, σ=0.0055 (1€ Filter 억제), 30fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "floor_low_angle_calibrated",
+        "nameKo": "바닥 거치 로우앵글 (+22° 상향 왜곡 · 사전 각도 보정 ON)",
+        "conditionSummary": "Pitch +22°, Yaw +10°, 3초 오버헤드 보정 ON, 30fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 162
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 163
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 151
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "anatomical_157_calibrated",
+        "nameKo": "해부학적 팔꿈치 미신전(~157°) · 사전 보정 ON",
+        "conditionSummary": "최대 신전 ~157° 체형, 사전 팔꿈치 보정 ON, 60fps",
+        "isOutOfSpecWarningCase": false,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 153
+          },
+          "LONG_CYCLE": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 155
+          },
+          "SNATCH": {
+            "aiCount": 100,
+            "manualCount": 100,
+            "errorPct": 0,
+            "noCounts": 0,
+            "calibratedDeg": 139
+          }
+        },
+        "totalAiCount": 300,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 0,
+        "meetsUnderOnePercentKpi": true
+      },
+      {
+        "id": "anatomical_157_uncalibrated",
+        "nameKo": "[비교·보정 미실시] 해부학적 팔꿈치 미신전(~157°) · 무보정",
+        "conditionSummary": "최대 신전 ~157° 체형, 보정 OFF (엄격 165° 적용 시)",
+        "isOutOfSpecWarningCase": true,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 0,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 100,
+        "meetsUnderOnePercentKpi": false
+      },
+      {
+        "id": "loose_attire_occlusion_limit",
+        "nameKo": "[단일 카메라 한계] 헐렁한 긴소매·심한 역광 가림 (권장 외 조건)",
+        "conditionSummary": "σ=0.016 + 14% 관절 오차 스파이크, 30fps (복장·조명 미준수)",
+        "isOutOfSpecWarningCase": true,
+        "perDiscipline": {
+          "JERK": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          },
+          "LONG_CYCLE": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          },
+          "SNATCH": {
+            "aiCount": 0,
+            "manualCount": 100,
+            "errorPct": 100,
+            "noCounts": 100,
+            "calibratedDeg": null
+          }
+        },
+        "totalAiCount": 0,
+        "totalManualCount": 300,
+        "aggregateErrorPct": 100,
+        "meetsUnderOnePercentKpi": false
+      }
+    ]
+  },
+  "fouls": {
+    "cameraCondition": "Yaw +12°, Pitch +5°, σ=0.004, 30fps, 1% occlusion spikes",
+    "totalFoulTrials": 360,
+    "macroF1": 1,
+    "meetsF1Target": true,
+    "categories": [
+      {
+        "category": "PRESS_OUT",
+        "labelKo": "프레스 아웃 (Press-out)",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "NO_FIXATION",
+        "labelKo": "상단 픽세이션 미달",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "NO_RACK_FIXATION",
+        "labelKo": "시작 Rack 정지 누락",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "FIRST_DIP_ARM_SEP",
+        "labelKo": "첫 딥 팔-몸통 분리 (IUKL)",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "ASYMMETRIC_LIFT",
+        "labelKo": "양손 비동시 거상",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "FREE_HAND_CONTACT",
+        "labelKo": "자유 손 신체 접촉",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "DOUBLE_SWING",
+        "labelKo": "더블 스윙 (IUKL 경고 / WKSF 종료)",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "SHOULDER_CONTACT",
+        "labelKo": "스내치 어깨 거치 (Switch / Stop)",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "STOP_VIOLATIONS",
+        "labelKo": "세트 강제 종료 위반 (바닥 접촉·벨트 아래 드롭)",
+        "trials": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    ]
+  },
+  "latency": {
+    "framesMeasured": 3720,
+    "fsmFilterP50Ms": 0.013,
+    "fsmFilterP99Ms": 0.0654,
+    "estimatedEndToEndCallLatencyP95Ms": 57.6,
+    "targetMaxLatencyMs": 300,
+    "meetsLatencyTarget": true
+  }
+}
